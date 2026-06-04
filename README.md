@@ -69,7 +69,7 @@ python src/main.py
 ## 🏗️ Architecture du projet
 
 ```text
-Day_29_password_manager/
+password_manager/
 ├── src/
 │   └── main.py          # Logique principale (POO)
 ├── assets/
